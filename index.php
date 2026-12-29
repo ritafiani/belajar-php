@@ -13,7 +13,8 @@ $title = "Halo, saya baru belajar PHP. Ini halaman pertamaku.";
   body {
     min-height: 100vh; display: flex; align-items: center; justify-content: center;
     font-family: 'Fredoka', Arial, sans-serif; text-align: center; overflow: hidden;
-    background: linear-gradient(160deg, #ffecd2 0%, #fcb69f 35%, #ff9a9e 65%, #a18cd1 100%);
+    /* background: linear-gradient(160deg, #ffecd2 0%, #fcb69f 35%, #ff9a9e 65%, #a18cd1 100%); */
+   background: black;
     background-size: 200% 200%; animation: bg 12s ease infinite;
   }
   @keyframes bg { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }

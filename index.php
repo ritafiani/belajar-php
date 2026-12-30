@@ -1,5 +1,5 @@
 <?php
-$title = "Halo, saya baru menghilangkan PHP. Ini halaman pertamaku.";
+$title = "Halo, saya baru mencoba PHP. Ini halaman pertamaku.";
 ?>
 <!DOCTYPE html>
 <html lang="id">
